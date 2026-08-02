@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>บ้านเช่า — Support</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: oklch(0.97 0.012 80);
+    --ink: oklch(0.30 0.03 80);
+    --ink-secondary: oklch(0.50 0.02 80);
+    --accent: oklch(0.70 0.16 40);
+    --border: oklch(0.30 0.03 80 / 0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: oklch(0.20 0.02 80);
+      --ink: oklch(0.93 0.015 80);
+      --ink-secondary: oklch(0.74 0.02 80);
+      --accent: oklch(0.76 0.14 40);
+      --border: oklch(1 0 0 / 0.14);
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+  }
+  .meta {
+    color: var(--ink-secondary);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: 40px;
+    margin-bottom: 12px;
+  }
+  p, li {
+    font-size: 16px;
+    color: var(--ink);
+  }
+  ul {
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 10px;
+  }
+  .contact {
+    background: oklch(0.70 0.16 40 / 0.08);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-top: 16px;
+  }
+  .contact p {
+    margin: 0;
+  }
+  a {
+    color: var(--accent);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>บ้านเช่า Support</h1>
+  <p class="meta">Rent &amp; utility billing for family-run rental rooms</p>
+
+  <h2>Common questions</h2>
+  <ul>
+    <li><strong>A property/room I added isn't showing up on another device.</strong> The app only syncs across devices if iCloud is signed in and the property has been shared with that person (Settings shows whether you're currently "Synced with iCloud"). If you're using a property that hasn't been shared yet, see "How do I share with family?" below.</li>
+    <li><strong>How do I share a property with family?</strong> Open the property, tap <strong>⋯</strong> at the top right, then "แชร์กับครอบครัว" (Share with Family), and send the link to whoever should see it. They accept it once and it stays synced from then on. Don't have each person import the same CSV separately — that creates separate, unsynced copies instead.</li>
+    <li><strong>How do I bring in old data from a spreadsheet?</strong> Settings → "นำเข้าข้อมูลจากไฟล์ CSV" (Import Data from CSV) reads a folder containing <code>properties.csv</code>, <code>units.csv</code>, and <code>monthly_records.csv</code>. Do this once, then share the resulting property with family rather than repeating the import on their device.</li>
+    <li><strong>How do I back up my data?</strong> Settings → "สำรองข้อมูลเป็นไฟล์ CSV" (Back Up Data as CSV) exports everything to the same 3-file format at any time.</li>
+    <li><strong>I marked something as paid and it reverted / an edit didn't save.</strong> This can happen if the device briefly lost its connection to iCloud mid-save. Check for an error alert (the app is designed to always show one rather than fail silently) and try again; if it keeps happening, let us know using the contact below.</li>
+    <li><strong>The app expired in TestFlight.</strong> TestFlight builds expire 90 days after upload regardless of use — this only affects the app binary, never your data, which lives in iCloud. Once a new build is uploaded, updating in the TestFlight app reconnects to the same data automatically.</li>
+  </ul>
+
+  <h2>Still need help?</h2>
+  <div class="contact">
+    <p>Email <a href="mailto:nathaponus@gmail.com">nathaponus@gmail.com</a> and I'll get back to you.</p>
+  </div>
+</main>
+</body>
+</html>
